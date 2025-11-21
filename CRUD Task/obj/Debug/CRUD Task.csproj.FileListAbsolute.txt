@@ -1,0 +1,13 @@
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\bin\Debug\CRUD Task.exe.config
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\bin\Debug\CRUD Task.exe
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\bin\Debug\CRUD Task.pdb
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD Task.csproj.AssemblyReference.cache
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD_Task.Form1.resources
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD_Task.Properties.Resources.resources
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD Task.csproj.GenerateResource.cache
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD Task.csproj.CoreCompileInputs.cache
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD Task.exe
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD Task.pdb
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD Task.exe.config
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD_Task.Deletecs.resources
+C:\Users\Makima\source\repos\CRUD Task\CRUD Task\obj\Debug\CRUD_Task.Update.resources

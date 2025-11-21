@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|c:\\users\\makima\\source\\repos\\crud task\\crud task\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|solutionrelative:crud task\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|C:\\Users\\Makima\\source\\repos\\CRUD Task\\crud task\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|solutionrelative:crud task\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|C:\\Users\\Makima\\source\\repos\\CRUD Task\\crud task\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|solutionrelative:crud task\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|C:\\Users\\Makima\\source\\repos\\CRUD Task\\crud task\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|solutionrelative:crud task\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|C:\\Users\\Makima\\source\\repos\\CRUD Task\\crud task\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|solutionrelative:crud task\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|C:\\Users\\Makima\\source\\repos\\CRUD Task\\crud task\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E86C6A4D-6A3E-4547-9EB7-E8EC7D3EEDE0}|CRUD Task\\CRUD Task.csproj|solutionrelative:crud task\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD Task\\Form1.cs",
+              "ToolTip": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Form1.cs [Design]",
+              "RelativeToolTip": "CRUD Task\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T01:59:16.506Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Form1.cs",
+              "RelativeDocumentMoniker": "CRUD Task\\Form1.cs",
+              "ToolTip": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Form1.cs",
+              "RelativeToolTip": "CRUD Task\\Form1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T12:34:53.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Update.cs",
+              "DocumentMoniker": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Update.cs",
+              "RelativeDocumentMoniker": "CRUD Task\\Update.cs",
+              "ToolTip": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Update.cs",
+              "RelativeToolTip": "CRUD Task\\Update.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAgwKgAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:04:05.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Update.cs",
+              "RelativeDocumentMoniker": "CRUD Task\\Update.cs",
+              "ToolTip": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Update.cs [Design]",
+              "RelativeToolTip": "CRUD Task\\Update.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:51:58.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cs",
+              "DocumentMoniker": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Delete.cs",
+              "RelativeDocumentMoniker": "CRUD Task\\Delete.cs",
+              "ToolTip": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Delete.cs",
+              "RelativeToolTip": "CRUD Task\\Delete.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAGcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:39:48.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Delete.cs",
+              "RelativeDocumentMoniker": "CRUD Task\\Delete.cs",
+              "ToolTip": "C:\\Users\\Makima\\source\\repos\\CRUD Task\\CRUD Task\\Delete.cs [Design]",
+              "RelativeToolTip": "CRUD Task\\Delete.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:37:07.494Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
